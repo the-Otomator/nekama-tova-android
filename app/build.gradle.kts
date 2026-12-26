@@ -8,7 +8,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "pro.gesher.twa"
+        applicationId = "app.nekama.twa"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
